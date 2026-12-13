@@ -23,8 +23,11 @@
 # misc
 .DS_Store
 
-# keys
-keys/*.pem
+# keys and secrets
+keys/*
+!keys/README.md
+*.pem
+*.key
 
 # debug
 npm-debug.log*
